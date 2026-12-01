@@ -1,0 +1,25 @@
+rows 2939 | features 83 | groups 165 | arms {'C': 2428}
+25 fold jobs
+[Parallel(n_jobs=8)]: Using backend LokyBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done   2 tasks      | elapsed:  3.0min
+[Parallel(n_jobs=8)]: Done  16 out of  25 | elapsed:  6.1min remaining:  3.4min
+[Parallel(n_jobs=8)]: Done  22 out of  25 | elapsed:  9.0min remaining:  1.2min
+[Parallel(n_jobs=8)]: Done  25 out of  25 | elapsed: 11.1min finished
+predictions written, 220425 rows, 11.3 min
+arm                predictor view  MAE_log_mean  MAE_log_sd  MAE_log_min  MAE_log_max  R2_pooled_mean    n
+  C              B0_constant   V3      0.196098    0.002754     0.193577     0.200582       -0.051569 2939
+  C  B1c_nearest_composition   V3      0.225269    0.002590     0.221106     0.228214       -0.364827 2939
+  C     hgb__B2_no_molecular   V3      0.202920    0.006149     0.197552     0.213403       -0.135293 2939
+  C   hgb__B3_only_molecular   V3      0.202510    0.004307     0.198101     0.208295       -0.117911 2939
+  C       hgb__B4_no_process   V3      0.202548    0.002258     0.200217     0.205758       -0.109677 2939
+  C                hgb__full   V3      0.199789    0.005240     0.193338     0.204653       -0.065189 2939
+  C                   lc_100   V3      0.199789    0.005240     0.193338     0.204653       -0.065189 2939
+  C                    lc_20   V3      0.210563    0.005857     0.202586     0.217322       -0.172828 2939
+  C                    lc_40   V3      0.210384    0.008698     0.199914     0.219659       -0.171625 2939
+  C                    lc_60   V3      0.200024    0.010006     0.188734     0.214366       -0.083868 2939
+  C                    lc_80   V3      0.198486    0.007030     0.188687     0.208520       -0.061074 2939
+  C   ridge__B2_no_molecular   V3      0.193396    0.003639     0.190476     0.197819       -0.028464 2939
+  C ridge__B3_only_molecular   V3      0.213791    0.003464     0.209966     0.219256       -0.255691 2939
+  C     ridge__B4_no_process   V3      0.216594    0.002899     0.212546     0.220383       -0.255665 2939
+  C              ridge__full   V3      0.208548    0.005963     0.200630     0.213786       -0.178945 2939
+total 12.0 min
