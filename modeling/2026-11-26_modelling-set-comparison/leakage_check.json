@@ -1,0 +1,177 @@
+{
+ "threshold_remove": 0.98,
+ "threshold_report": 0.9,
+ "removed_features": [],
+ "watch_list": [
+  {
+   "feature": "method_missing",
+   "variant": "value",
+   "block": "process",
+   "mutual_info_with_source": 0.6902378925,
+   "arm_bal_acc": 0.9547072759,
+   "missing_share": 0.0
+  }
+ ],
+ "top_20": [
+  {
+   "feature": "method_missing",
+   "variant": "value",
+   "block": "process",
+   "mutual_info_with_source": 0.6902378925,
+   "arm_bal_acc": 0.9547072759,
+   "missing_share": 0.0
+  },
+  {
+   "feature": "frr_aqueous_to_organic",
+   "variant": "is_missing",
+   "block": "process",
+   "mutual_info_with_source": 0.5359186892,
+   "arm_bal_acc": 0.8734253447,
+   "missing_share": 0.5985028921
+  },
+  {
+   "feature": "method_microfluidic",
+   "variant": "value",
+   "block": "process",
+   "mutual_info_with_source": 0.430922966,
+   "arm_bal_acc": 0.8089020297,
+   "missing_share": 0.0
+  },
+  {
+   "feature": "tfr_ml_min",
+   "variant": "is_missing",
+   "block": "process",
+   "mutual_info_with_source": 0.3854075611,
+   "arm_bal_acc": 0.7256766405,
+   "missing_share": 0.7526369513
+  },
+  {
+   "feature": "process_temp_c",
+   "variant": "is_missing",
+   "block": "process",
+   "mutual_info_with_source": 0.3060971281,
+   "arm_bal_acc": 0.7129690586,
+   "missing_share": 0.7798570942
+  },
+  {
+   "feature": "frr_aqueous_to_organic",
+   "variant": "value",
+   "block": "process",
+   "mutual_info_with_source": 0.4567340704,
+   "arm_bal_acc": 0.6370777661,
+   "missing_share": 0.5985028921
+  },
+  {
+   "feature": "lipid_peg_NumRotatableBonds",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.3902894892,
+   "arm_bal_acc": 0.5792717132,
+   "missing_share": 0.2623341273
+  },
+  {
+   "feature": "lipid_peg_MolMR",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.378652137,
+   "arm_bal_acc": 0.5792717132,
+   "missing_share": 0.2623341273
+  },
+  {
+   "feature": "pct_sterol",
+   "variant": "value",
+   "block": "composition",
+   "mutual_info_with_source": 0.6259741765,
+   "arm_bal_acc": 0.5567464696,
+   "missing_share": 0.1262334127
+  },
+  {
+   "feature": "lipid_peg_MolLogP",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.3886568833,
+   "arm_bal_acc": 0.5413446114,
+   "missing_share": 0.2623341273
+  },
+  {
+   "feature": "pct_peg",
+   "variant": "value",
+   "block": "composition",
+   "mutual_info_with_source": 0.590636775,
+   "arm_bal_acc": 0.5230683641,
+   "missing_share": 0.2061925825
+  },
+  {
+   "feature": "pct_helper",
+   "variant": "value",
+   "block": "composition",
+   "mutual_info_with_source": 0.9526906106,
+   "arm_bal_acc": 0.4944482564,
+   "missing_share": 0.0285811501
+  },
+  {
+   "feature": "lipid_peg_MolWt",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.3807942016,
+   "arm_bal_acc": 0.4868044674,
+   "missing_share": 0.2623341273
+  },
+  {
+   "feature": "lipid_peg_HeavyAtomCount",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.3841289169,
+   "arm_bal_acc": 0.4868044674,
+   "missing_share": 0.2623341273
+  },
+  {
+   "feature": "lipid_peg_BalabanJ",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.3868108642,
+   "arm_bal_acc": 0.479562861,
+   "missing_share": 0.2623341273
+  },
+  {
+   "feature": "pct_ionizable",
+   "variant": "value",
+   "block": "composition",
+   "mutual_info_with_source": 0.6779267316,
+   "arm_bal_acc": 0.4673033593,
+   "missing_share": 0.3797209935
+  },
+  {
+   "feature": "lipid_helper_BalabanJ",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.5046622062,
+   "arm_bal_acc": 0.4493393541,
+   "missing_share": 0.1565158217
+  },
+  {
+   "feature": "lipid_helper_HeavyAtomCount",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.4206833754,
+   "arm_bal_acc": 0.4488228913,
+   "missing_share": 0.1565158217
+  },
+  {
+   "feature": "tfr_ml_min",
+   "variant": "value",
+   "block": "process",
+   "mutual_info_with_source": 0.153495784,
+   "arm_bal_acc": 0.4429468516,
+   "missing_share": 0.7526369513
+  },
+  {
+   "feature": "lipid_ionizable_NumRotatableBonds",
+   "variant": "value",
+   "block": "lipid_structure",
+   "mutual_info_with_source": 0.2959093358,
+   "arm_bal_acc": 0.4410033936,
+   "missing_share": 0.6597482137
+  }
+ ]
+}
