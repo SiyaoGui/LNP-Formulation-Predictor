@@ -128,21 +128,43 @@ def descriptor_table(smiles_list):
     return out, failed
 
 
-def build(verbose=True):
+# protocol 2.1 and 2.2. The filters are copied from the protocol word for word; nothing else
+# is dropped. `log` says whether the target is modelled in log10 space.
+TARGETS = {
+    # size: non-empty and <= 1000 nm, modelled as log10
+    'size': {'column': 'size_nm', 'low': None, 'high': 1000.0, 'log': True, 'unit': 'log10(nm)'},
+    # pdi: the protocol excludes the 36 rows above 1 (all Luciani) and says nothing else
+    'pdi': {'column': 'pdi', 'low': 0.0, 'high': 1.0, 'log': False, 'unit': 'PDI'},
+    # ee: the protocol excludes only the row above 100. Nine rows report exactly 0, which is a
+    # failed encapsulation and a real result, so they stay: the protocol does not exclude them.
+    'ee': {'column': 'ee_pct', 'low': 0.0, 'high': 100.0, 'log': False, 'unit': '百分点'},
+}
+
+
+def build(verbose=True, target='size'):
     """Returns (frame, X, blocks, report). The frame carries target, group and arm masks."""
+    if target not in TARGETS:
+        raise SystemExit('unknown target %r, expected one of %s' % (target, sorted(TARGETS)))
+    spec = TARGETS[target]
     hashes = check_locked_files()
     m = pd.read_csv(os.path.join(SET, 'modelling_set.csv'), dtype=str, keep_default_na=False)
     lip = pd.read_csv(os.path.join(V4, 'lipid_structures.csv'), dtype=str, keep_default_na=False)
     pay = pd.read_csv(os.path.join(V4, 'payload_structures.csv'), dtype=str, keep_default_na=False)
 
-    # ---- target and row filter (protocol 2.1) ----
-    size = pd.to_numeric(m.size_nm, errors='coerce')
-    keep = size.notna() & (size <= 1000)
-    report = {'rows_in_set': int(len(m)), 'rows_with_size': int(size.notna().sum()),
-              'rows_dropped_over_1000nm': int((size > 1000).sum()),
+    # ---- target and row filter (protocol 2.1 for size, 2.2 for pdi and ee) ----
+    raw = pd.to_numeric(m[spec['column']], errors='coerce')
+    keep = raw.notna() & (raw <= spec['high'])
+    if spec['low'] is not None:
+        keep &= raw >= spec['low']
+    report = {'target': target, 'target_column': spec['column'], 'target_unit': spec['unit'],
+              'modelled_in_log10': spec['log'], 'filter_high': spec['high'], 'filter_low': spec['low'],
+              'rows_in_set': int(len(m)), 'rows_with_target': int(raw.notna().sum()),
+              'rows_dropped_by_filter': int((raw.notna() & ~keep).sum()),
+              'rows_dropped_by_source': m[raw.notna() & ~keep].source_dataset.value_counts().to_dict(),
               'rows_in_size_task': int(keep.sum())}
     d = m[keep].reset_index(drop=True).copy()
-    y = np.log10(pd.to_numeric(d.size_nm, errors='coerce').values)
+    vals = pd.to_numeric(d[spec['column']], errors='coerce').values
+    y = np.log10(vals) if spec['log'] else vals.astype(float)
 
     # ---- groups (protocol 3.2) ----
     doi = d.paper_doi.map(normalise_doi)
@@ -211,7 +233,7 @@ def build(verbose=True):
     frame = pd.DataFrame({
         'record_key': d.record_key.values, 'source_dataset': d.source_dataset.values,
         'use_class': d.use_class.values, 'needs_review': d.needs_review.values,
-        'group': group, 'y': y, 'size_nm': pd.to_numeric(d.size_nm, errors='coerce').values,
+        'group': group, 'y': y, 'target_raw': vals.astype(float),
     })
     for k, v in arm.items():
         frame['arm_' + k] = v

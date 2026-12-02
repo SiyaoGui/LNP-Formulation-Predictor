@@ -1,0 +1,57 @@
+# 本轮实际用到的配置，由 write_config.py 从代码和环境里读出来，不是手写的
+protocol: docs/modelling-set-comparison-protocol.md
+protocol_commit: "03756abb5a0aabf7bd82f8f4d68d9c93421bdfcf"
+code_commit_at_run_time: "150aecdc4bd49a08b5a9869b81e07685656dfef5"
+run_date: "2026-11-26"
+arms: [A, B]
+seeds: [0, 1, 2, 3, 4]
+folds: 5
+inner_folds_for_tuning: 3
+bootstrap_resamples: 2000
+target: log10(size_nm), size_nm <= 1000
+grouping: normalised paper DOI, rows without a DOI each their own group
+splitter: pipeline.grouped_folds, groups shuffled by the seed then placed into the fold holding the fewest rows
+
+data_sha256:
+  modelling_set.csv: "3ae21f094a6cfc8eea426fa4b296a52ddfa9e96b75d8643716494426d7fd1a70"
+  formulations.csv: "0ad90cbee1bc39fe310cd6a9608642605d3335b29743988274a4d8e176fe727e"
+  provisional_q24_mass_converted.csv: "7456d8de7995ba994b92492d31f216d8a82f69aa26f29b988e3fd50cbe71bae6"
+  payload_structures.csv: "6213635d38bab148d4b0ae79691dcee9c2b0206df1e076f1af95c470bfeab243"
+  lipid_structures.csv: "faa31d32125afdfecb5f0755a1de1064fbbec61f46adf73802f96b836d724fd9"
+
+rows:
+  rows_in_set: 3242
+  rows_with_target: 3043
+  rows_dropped_by_filter: 203
+  rows_in_size_task: 2840
+  groups: 165
+  rows_without_doi: 5
+  n_features: 83
+  arm_rows: {"A": 1519, "B": 2840, "C": 2400}
+
+feature_sets:
+  full: ["composition", "lipid_structure", "payload_structure", "process"]
+  B2_no_molecular: ["composition", "process"]
+  B3_only_molecular: ["lipid_structure", "payload_structure"]
+  B4_no_process: ["composition", "lipid_structure", "payload_structure"]
+method_classes: ["direct_dissolution", "dual_centrifugation", "ethanol_injection", "film_hydration", "high_pressure_or_tff", "high_throughput_screen", "manual_mixing", "microfluidic", "missing", "other", "preformed_vesicle", "snalp_like", "t_junction", "ugi_reaction"]
+descriptors: ["MolWt", "MolLogP", "TPSA", "NumHDonors", "NumHAcceptors", "NumRotatableBonds", "RingCount", "FractionCSP3", "NumAromaticRings", "HeavyAtomCount", "MolMR", "BalabanJ"]
+
+grids:
+  hgb: [{"max_depth": 2, "learning_rate": 0.03, "max_iter": 200, "min_samples_leaf": 2}, {"max_depth": 2, "learning_rate": 0.03, "max_iter": 200, "min_samples_leaf": 5}, {"max_depth": 2, "learning_rate": 0.03, "max_iter": 500, "min_samples_leaf": 2}, {"max_depth": 2, "learning_rate": 0.03, "max_iter": 500, "min_samples_leaf": 5}, {"max_depth": 2, "learning_rate": 0.1, "max_iter": 200, "min_samples_leaf": 2}, {"max_depth": 2, "learning_rate": 0.1, "max_iter": 200, "min_samples_leaf": 5}, {"max_depth": 2, "learning_rate": 0.1, "max_iter": 500, "min_samples_leaf": 2}, {"max_depth": 2, "learning_rate": 0.1, "max_iter": 500, "min_samples_leaf": 5}, {"max_depth": 3, "learning_rate": 0.03, "max_iter": 200, "min_samples_leaf": 2}, {"max_depth": 3, "learning_rate": 0.03, "max_iter": 200, "min_samples_leaf": 5}, {"max_depth": 3, "learning_rate": 0.03, "max_iter": 500, "min_samples_leaf": 2}, {"max_depth": 3, "learning_rate": 0.03, "max_iter": 500, "min_samples_leaf": 5}, {"max_depth": 3, "learning_rate": 0.1, "max_iter": 200, "min_samples_leaf": 2}, {"max_depth": 3, "learning_rate": 0.1, "max_iter": 200, "min_samples_leaf": 5}, {"max_depth": 3, "learning_rate": 0.1, "max_iter": 500, "min_samples_leaf": 2}, {"max_depth": 3, "learning_rate": 0.1, "max_iter": 500, "min_samples_leaf": 5}]
+  ridge: [{"alpha": 0.01}, {"alpha": 0.1}, {"alpha": 1}, {"alpha": 10}, {"alpha": 100}, {"alpha": 1000}]
+
+leakage_check:
+  threshold_remove: 0.98
+  removed_features: []
+  highest_single_feature_balanced_accuracy: 0.9518
+
+environment:
+  python: "3.11.3"
+  platform: "Windows-10-10.0.26300-SP0"
+  numpy: "1.24.3"
+  pandas: "1.5.3"
+  scipy: "1.10.1"
+  scikit_learn: "1.2.2"
+  rdkit: "2026.09.2"
+  note: "rdkit 本机原先没有，2026-11-26 用 pip 装上 2026.09.2 后才跑得了描述符；线上模型 m4_model.joblib 是 sklearn 1.8.0 存的，本环境是 1.2.2，协议第七节第 6 条的线上对照没在本轮做"

@@ -148,18 +148,27 @@ def one_fold(arm, seed, fold_id, tr_all, te, X, y, groups, arm_mask, blocks, pct
     return res
 
 
-def metrics(y_true, y_pred):
+def metrics(y_true, y_pred, log_scale=True):
+    """`log_scale` says whether the target is log10. The nm-space numbers only make sense
+    then, so for PDI and encapsulation they are left out instead of being computed on a
+    quantity that was never logged."""
     err = y_pred - y_true
     out = {
         'n': int(len(y_true)),
-        'MAE_log': float(np.mean(np.abs(err))),
-        'RMSE_log': float(np.sqrt(np.mean(err ** 2))),
+        'MAE': float(np.mean(np.abs(err))),
+        'RMSE': float(np.sqrt(np.mean(err ** 2))),
+        'median_abs_error': float(np.median(np.abs(err))),
         'R2_pooled': float(1 - np.sum(err ** 2) / np.sum((y_true - y_true.mean()) ** 2))
         if len(y_true) > 1 and np.var(y_true) > 0 else float('nan'),
-        'median_fold_error': float(10 ** np.median(np.abs(err))),
-        'MAE_nm': float(np.mean(np.abs(10 ** y_pred - 10 ** y_true))),
-        'RMSE_nm': float(np.sqrt(np.mean((10 ** y_pred - 10 ** y_true) ** 2))),
     }
+    if log_scale:
+        out.update({
+            'MAE_log': out['MAE'],
+            'RMSE_log': out['RMSE'],
+            'median_fold_error': float(10 ** np.median(np.abs(err))),
+            'MAE_nm': float(np.mean(np.abs(10 ** y_pred - 10 ** y_true))),
+            'RMSE_nm': float(np.sqrt(np.mean((10 ** y_pred - 10 ** y_true) ** 2))),
+        })
     out['spearman'] = float(spearmanr(y_true, y_pred).correlation) if len(y_true) > 2 else float('nan')
     return out
 
@@ -192,12 +201,16 @@ def main():
     # Added after the main run; with the default empty value the behaviour is unchanged.
     ap.add_argument('--exclude', default='', choices=['', 'needs_review', 'khodadadi'])
     ap.add_argument('--tag', default='')
+    # protocol 2.2: pdi and ee are secondary targets, internal use only, and take no
+    # part in the pass/fail decision of 6.3.
+    ap.add_argument('--target', default='size', choices=['size', 'pdi', 'ee'])
     args = ap.parse_args()
     arms = args.arms.split(',')
     seeds = [int(s) for s in args.seeds.split(',')]
 
     t0 = time.time()
-    frame, Xdf, blocks_named, report, hashes = P.build(verbose=False)
+    frame, Xdf, blocks_named, report, hashes = P.build(verbose=False, target=args.target)
+    log_scale = P.TARGETS[args.target]['log']
     if args.exclude:
         drop = (frame.needs_review == 'yes') if args.exclude == 'needs_review' \
             else (frame.source_dataset == 'khodadadi2025')
@@ -267,7 +280,7 @@ def main():
                     q = p[vf(p)]
                     if len(q) < 5:
                         continue
-                    m = metrics(q.y.values, q.pred.values)
+                    m = metrics(q.y.values, q.pred.values, log_scale)
                     m.update({'seed': seed, 'arm': arm, 'predictor': predictor, 'view': vname})
                     res['per_seed'].append(m)
             for predictor in ('B0_constant', 'B1c_nearest_composition', 'ridge__full',
@@ -307,19 +320,23 @@ def main():
                 q = pred[(pred.seed == seed) & (pred.arm == arm) & (pred.predictor == key)]
                 if len(q) < 5:
                     continue
-                m = metrics(q.y.values, q.pred.values)
+                m = metrics(q.y.values, q.pred.values, log_scale)
                 m.update({'seed': seed, 'arm': arm, 'fraction': frac})
                 res['learning_curve'].append(m)
 
     per_seed = pd.DataFrame(res['per_seed'])
     summary = (per_seed.groupby(['arm', 'predictor', 'view'])
-               .agg(MAE_log_mean=('MAE_log', 'mean'), MAE_log_sd=('MAE_log', 'std'),
-                    MAE_log_min=('MAE_log', 'min'), MAE_log_max=('MAE_log', 'max'),
+               .agg(MAE_mean=('MAE', 'mean'), MAE_sd=('MAE', 'std'),
+                    MAE_min=('MAE', 'min'), MAE_max=('MAE', 'max'),
                     R2_pooled_mean=('R2_pooled', 'mean'), n=('n', 'first')).reset_index())
+    if log_scale:   # keep the column names the size run already wrote
+        summary = summary.rename(columns={'MAE_mean': 'MAE_log_mean', 'MAE_sd': 'MAE_log_sd',
+                                          'MAE_min': 'MAE_log_min', 'MAE_max': 'MAE_log_max'})
     res['summary'] = json.loads(summary.to_json(orient='records'))
     with open(os.path.join(HERE, 'metrics%s.json' % tag), 'w', encoding='utf-8') as f:
         json.dump(res, f, ensure_ascii=False, indent=1, default=float)
     summary.to_csv(os.path.join(HERE, 'summary_table%s.csv' % tag), index=False, encoding='utf-8-sig')
+    print('目标 %s，单位 %s' % (args.target, P.TARGETS[args.target]['unit']))
     print(summary[summary.view == 'V3'].to_string(index=False))
     print('total %.1f min' % ((time.time() - t0) / 60))
 
