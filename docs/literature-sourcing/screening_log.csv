@@ -1,1 +1,470 @@
-doi,molecule,first_author,year,venue,n_molecules,ee_per_molecule,process_fixed,separation_method,table_location,access,licence,verdict,failed_criterion,note,job,date_added
+﻿doi,molecule,first_author,year,venue,n_molecules,ee_per_molecule,process_fixed,separation_method,table_location,access,licence,verdict,failed_criterion,note,job,date_added
+10.1021/acsnano.5c20971,NA,Nandrajog A,2026,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,LNP 浓度定量方法，无载荷配方,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d1nr07775a,NA,Minelli C,2022,Nanoscale,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X13,VAMAS 粒子数浓度实验室间比对，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11051-021-05220-6,NA,Farkas N,2021,Journal of nanoparticle research : an interdisciplinary forum for nanoscale science and technology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,DLS 分布算法，计量学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1088/1361-6501/ac42b2,NA,NA,2021,Measurement Science and Technology,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,DLS 角度依赖，计量学,标题摘要层筛选 2026-12-10,2026-12-10
+10.2760/753191,NA,NA,2020,Unknown Journal,NA,NA,NA,NA,NA,未列入取全文清单,DOI 未在 Crossref 解析到，需人工核实,排除,X13,二氧化硅 Zeta 标准物质认证,标题摘要层筛选 2026-12-10,2026-12-10
+10.6028/nist.sp.260-209,NA,NA,2020,Unknown Journal,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,二氧化硅 Zeta 标准物质认证,标题摘要层筛选 2026-12-10,2026-12-10
+10.6028/nist.sp.260-208,NA,NA,2020,Unknown Journal,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,二氧化硅 Zeta 标准物质认证,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11051-019-4630-2,NA,NA,2019,Journal of Nanoparticle Research,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,DLS 均值算法不等价，计量学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/20013078.2017.1344087,NA,Vestad B,2017,Journal of extracellular vesicles,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X4,细胞外囊泡 NTA 表征,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.colsurfa.2015.08.044,NA,NA,2015,Colloids and Surfaces A: Physicochemical and Engineering Aspects,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,Zeta 测量规程标准化，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics18030384,NA,Zelkó R,2026,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,细胞外囊泡载药策略，非 LNP,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ajps.2023.100811,NA,Han R,2023,Asian journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X11,库中已有 24 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2013.10.029,NA,Cern A,2014,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,计算设计加实验验证的脂质体药物，有 EE，需全文核 N2 N3 N4,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-025-01975-4,NA,Chan A,2025,Nature nanotechnology,NA,NA,NA,NA,NA,全文已取,cc by,排除,X1,核酸载荷，且库中已有 1 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.5c09066,NA,Zhang Z,2025,ACS nano,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X12,纯计算，TuNa-AI 核方法,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsabm.4c01716,NA,Kumar G,2025,ACS applied bio materials,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-024-52685-1,NA,Schober GB,2024,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,RNA 载荷，库中已有 6 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2023.122951,NA,Macedo B,2023,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,荟萃分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2024.124641,NA,Pittiu A,2024,International journal of pharmaceutics,NA,NA,NA,NA,NA,开放获取受阻,cc by,待定,,微流控脂质体稀释对包封率影响，需全文核载荷身份与配方,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.impact.2021.100317,NA,Sizochenko N,2021,NanoImpact,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,排除,X13,金属氧化物 Zeta 荟萃分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2024.124940,NA,Börjesdotter AM,2025,International journal of pharmaceutics,NA,NA,NA,NA,NA,开放获取受阻,cc by,排除,X3,LNP 性质 AF4 SAXS，未按配方报配对数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.mtbio.2026.103483,NA,Yu M,2026,Materials today. Bio,NA,NA,NA,NA,NA,全文已取,cc by,排除,X1,siRNA 载荷，库中已有 25 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.nanolett.8b00432,NA,Paunovska K,2018,Nano letters,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X1,核酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2026.127405,NA,Adzavon KP,2026,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,LNP 储存稳定性基准集，核酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1155/adpp/5531134,NA,Haddad R.,2026,Advances in pharmacological and pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,系统综述,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2026.127476,NA,Maharjan R,2026,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,siRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jpha.2024.100996,NA,Maharjan R,2024,Journal of pharmaceutical analysis,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,mRNA 载荷，库中已有 24 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.langmuir.2c02657,NA,Jakubek ZJ,2023,Langmuir : the ACS journal of surfaces and colloids,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,参考物质储存稳定性，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jpba.2023.115751,NA,Giordani S,2023,Journal of pharmaceutical and biomedical analysis,NA,NA,NA,NA,NA,开放获取受阻,cc by-nc-nd,排除,X5,综述,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ma14020290,NA,Ramaye Y,2021,"Materials (Basel, Switzerland)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,二氧化硅与聚苯乙烯 Zeta 方法学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.xphs.2021.11.006,NA,Benkstein KD,2022,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,亚微米颗粒分散体实验室间比对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.impact.2017.12.004,NA,NA,2018,NanoImpact,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,粒径实验室间比对，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/c6en00136j,NA,NA,2016,Environmental science. Nano,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X13,nanoEHS Zeta 指南,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11051-011-0624-4,NA,NA,2011,Journal of Nanoparticle Research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,二氧化硅粒径 Zeta 实验室间比对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2024.01.037,NA,Parot J,2024,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,开放获取受阻,cc by,排除,X1,LNP-RNA 质量评估，库中已有 2 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s00769-026-01708-7,NA,NA,2026,Accreditation and Quality Assurance,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X3,LNP 与脂质体认证参考物质，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/1061186x.2025.2484773,NA,Wang JP,2025,Journal of drug targeting,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X5,脂质体包封率测定方法系统综述,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsomega.9b00825,NA,Gonzalez Gomez A,2019,ACS omega,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,脂质体载葡萄球菌抗生素，有 EE，需全文核分子身份与配方,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2020.01.049,NA,Parot J,2020,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,脂质体制剂 AF4 物理表征，需全文核是否按配方报数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.addr.2023.114708,NA,Kumar M,2023,Advanced drug delivery reviews,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X5,综述，生物分布系数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41596-021-00635-w,NA,Hajal C,2022,Nature protocols,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,排除,X13,血脑屏障微流控模型，非制剂研究,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.xphs.2025.01.026,NA,Yuan T,2025,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,双载药脂质体包封率测定方法，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.aca.2023.341234,NA,Marques SS,2023,Analytica chimica acta,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,双氯芬酸在聚合物与脂质载体中的包封，需全文核脂质体系那部分,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s13346-025-01807-x,NA,Biscaia-Caleiras M,2025,Drug delivery and translational research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,膜流动性与包封率预测模型，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.omtm.2025.101596,NA,Guruge AG,2025,Molecular therapy. Methods & clinical development,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,mRNA LNP 结构，X 射线与分子动力学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.4c01437,NA,Li M,2025,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,分子动力学与核磁，模拟为主,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.4c00080,NA,Lange JJ,2024,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,纯计算，描述符与溶质脂质相互作用,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.csbj.2024.01.012,NA,Jarzynska K,2024,Computational and structural biotechnology journal,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,纯计算，脂质体 Zeta 的 nano-QSPR,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2024.124367,NA,Miles CM,2024,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,纯计算，分子动力学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.4c00328,NA,Amărandi RM,2024,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,纯计算，粗粒化分子动力学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.2c01078,NA,Balouch M,2023,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,纯计算，前药设计,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jpcb.0c06109,NA,Duncan KM,2020,The journal of physical chemistry. B,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,香豆素膜分配系数，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fphar.2019.01064,NA,Moles E,2019,Frontiers in pharmacology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,双质子碱性药物在脂质体系中的分布建模,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jp509348a,NA,Bittermann K,2014,The journal of physical chemistry. B,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X12,纯计算，COSMOmic 分配系数预测,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/es200855w,NA,Endo S,2011,Environmental science & technology,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X5,综述，膜脂质富集中性有机物,标题摘要层筛选 2026-12-10,2026-12-10
+10.1897/05-550r.1,NA,Kwon JH,2006,Environmental toxicology and chemistry,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,内分泌干扰物在合成膜囊泡中的分配，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2005.04.029,NA,Nii T,2005,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,微囊化囊泡法制备脂质体的水溶与难溶药物包封率，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/1521-3838(200105)20:1<46::aid-qsar46>3.0.co;2-x,NA,NA,2001,Quantitative Structure-Activity Relationships,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,酸碱性药物进入脂质体的 pH 依赖分配，QSAR,标题摘要层筛选 2026-12-10,2026-12-10
+10.1093/bib/bbag092,NA,Gong D,2026,Briefings in bioinformatics,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X1,核酸载荷，转染效率,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.molliq.2026.129530,NA,NA,2026,Journal of Molecular Liquids,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,待定,,不同工艺的卵磷脂胶体载槲皮素与芦丁，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jctc.5c01207,NA,Kjølbye LR,2026,Journal of chemical theory and computation,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,Martini 3 粗粒化建模模块,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41597-020-0391-0,NA,Hoffmann C,2020,Scientific data,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,630 条药物穿膜分子动力学轨迹,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/c7fo00508c,NA,Huang M,2017,Food & function,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,待定,,槲皮素山奈酚木犀草素三个黄酮在脂质体中的包封，最像 P 类，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2025.125894,NA,Costa R,2025,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,纳米结构脂质载体载槲皮素水凝胶，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jddst.2019.101148,NA,NA,2019,Journal of Drug Delivery Science and Technology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,天然脂质纳米载体局部递送槲皮素，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.4c00744,NA,Paloncýová M,2025,Molecular pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，脂质介导 API 递送的计算方法,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.xphs.2024.09.015,NA,Dorsey PJ,2024,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，LNP 配方的机器学习,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.langmuir.0c03039,NA,Terada T,2021,Langmuir : the ACS journal of surfaces and colloids,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,可离子化阳离子脂质 LNP 的实验设计表征，需全文核有无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.foodchem.2025.143650,NA,Simon L,2025,Food chemistry,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,槲皮素在胶束与脂质体中的抗氧化效能，需全文核有无包封率,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics17040459,NA,Heredero J,2025,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.omtm.2025.101436,NA,Hosseini-Kharat M,2025,Molecular therapy. Methods & clinical development,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，LNP 为何靶向肝,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.biomaterials.2025.123671,NA,Guerrero ED,2026,Biomaterials,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷，库中已有 2 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2022.03.046,NA,LoPresti ST,2022,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41596-022-00755-x,NA,Wang X,2023,Nature protocols,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷，库中已有 2 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d1bm01454d,NA,Álvarez-Benedicto E,2022,Biomaterials science,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷，库中已有 13 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41597-025-05520-9,NA,Goren A,2025,Scientific data,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X13,聚乳酸羟基乙酸共聚物体系，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.7554/elife.90061,NA,Tiemann JKS,2024,eLife,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,分子动力学模拟数据集,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adfm.202514387,NA,NA,2025,Advanced Functional Materials,NA,NA,NA,NA,NA,开放获取受阻,CC BY（Crossref）,排除,X12,纳米药物配方开发的机器学习,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.dib.2026.112667,NA,Lavagna L,2026,Data in brief,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X11,库中已有 346 行，即 lavagna2026,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-026-68818-1,NA,Collins E,2026,Nature communications,NA,NA,NA,NA,NA,全文已取,cc by,排除,X1,核酸递送 LNP 数据库,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpx.2025.100393,NA,Yanes D,2025,International journal of pharmaceutics: X,NA,NA,NA,NA,NA,全文已取,cc by,待定,,体外释放与配方数据 AI 就绪化，需全文核是否含可抽配方,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-025-68103-7,NA,Moore ST,2026,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,核酸载荷，条形码筛选,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41551-023-01030-4,NA,Rhym LH,2023,Nature biomedical engineering,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 条形码筛选,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11095-025-03853-z,NA,Lu T,2025,Pharmaceutical research,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,非晶固体分散体，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.5334/dsj-2026-020,NA,NA,2026,Data Science Journal,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,材料科学数据管理软件,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41597-026-07052-2,NA,Kirchner F,2026,Scientific data,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,纳米 CT 本体与电子实验记录,标题摘要层筛选 2026-12-10,2026-12-10
+10.1557/s43577-025-00882-2,NA,NA,2025,MRS Bulletin,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,材料显微与实验室信息系统数据规范,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41597-024-03324-x,NA,Ammar A,2024,Scientific data,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,纳米安全数据可复用性评估,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12989-021-00442-x,NA,Elberskirch L,2022,Particle and fibre toxicology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,数字研究数据元数据模式,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.impact.2020.100277,NA,Wheeler RM,2021,NanoImpact,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,荟萃分析框架，单位,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.scitotenv.2021.148843,NA,Dodds WK,2021,The Science of the total environment,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,工程纳米材料环境归趋荟萃分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/c9nr08323e,NA,Comandella D,2020,Nanoscale,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X13,纳米材料理化数据质量评估,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-019-0498-7,NA,Florindo HF,2019,Nature nanotechnology,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,MIRIBEL 标准实施,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-019-0497-8,NA,Lammers T,2019,Nature nanotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,生物纳米科学标准,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-018-0246-4,NA,Faria M,2018,Nature nanotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,生物纳米实验文献最小报告要求,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/wnan.1531,NA,Halamoda-Kenzaoui B,2019,Wiley interdisciplinary reviews. Nanomedicine and nanobiotechnology,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X5,纳米药物标准与监管需求,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-018-21431-9,NA,Ha MK,2018,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,氧化物纳米材料毒性分类,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s13346-024-01646-2,NA,Caputo F,2024,Drug delivery and translational research,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,纳米药物国际标准化路线图,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jev2.70265,NA,Douanne N,2026,Journal of extracellular vesicles,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,排除,X4,癌细胞与细胞外囊泡脂质组,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.biomaterials.2026.124202,NA,Zhang X,2026,Biomaterials,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,人血脑屏障组织模型表征 LNP 递送，核酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/smll.202503034,NA,Isaac I,2025,"Small (Weinheim an der Bergstrasse, Germany)",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2023.07.058,NA,Dilliard SA,2023,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adma.202306808,NA,Ning D,2024,"Advanced materials (Deerfield Beach, Fla.)",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,质膜仿生纳米载体递送化疗药，需全文核载荷与配方,标题摘要层筛选 2026-12-10,2026-12-10
+10.1073/pnas.2109256118,NA,Dilliard SA,2021,Proceedings of the National Academy of Sciences of the United States of America,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-020-0669-6,NA,Cheng Q,2020,Nature nanotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 与 CRISPR 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/nrm.2017.138,NA,Harayama T,2018,Nature reviews. Molecular cell biology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,综述，膜脂质组成多样性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41596-018-0033-6,NA,Doktorova M,2018,Nature protocols,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,不对称磷脂囊泡作细胞膜模型，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.actbio.2020.02.018,NA,Yang K,2020,Acta biomaterialia,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,脂质体组成与蛋白冠，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejpb.2015.06.026,NA,Soema PC,2015,European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X3,脂质体组成预测粒径与 Zeta，空载体,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.5c19138,NA,Han EL,2026,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.nanolett.3c05031,NA,Zamora ME,2024,Nano letters,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adma.202311283,NA,Kim D,2024,"Advanced materials (Deerfield Beach, Fla.)",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,糖萼仿生纳米粒，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adma.202313791,NA,Vaidya A,2024,"Advanced materials (Deerfield Beach, Fla.)",NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,siRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.5c15613,NA,Hanna AR,2026,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,微流控批量制备 LNP 文库，无载荷配对数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-024-50619-z,NA,Xu Y,2024,Nature communications,NA,NA,NA,NA,NA,全文已取,cc by,排除,X1,mRNA 载荷，库中已有 69 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-024-55072-6,NA,Wang W,2024,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics17080992,NA,Bhujel R,2025,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.nanolett.3c05057,NA,Seder I,2024,Nano letters,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X3,可放大的微流控制剂平台，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/molecules27144602,NA,Yaghmur A,2022,"Molecules (Basel, Switzerland)",NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，微流控合成与原位散射表征,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejpb.2024.114571,NA,Schultz D,2024,European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V,NA,NA,NA,NA,NA,开放获取受阻,cc by,排除,X1,RNA 包封率定量方法，核酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejps.2022.106267,NA,Holsæter AM,2022,European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences,NA,NA,NA,NA,NA,开放获取受阻,cc by,待定,,多西他赛包埋随脂质体组成变化的配方筛选，最像 L 类，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics14102237,NA,Thomsen MS,2022,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，转铁蛋白受体靶向纳米粒跨血脑屏障,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12987-022-00315-1,NA,Hernando S,2022,Fluids and barriers of the CNS,NA,NA,NA,NA,NA,全文已取,cc by,排除,X2,神经营养因子载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.namjnl.2026.100142,NA,Kurtenbach P,2026,NAM journal,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,iPSC 血脑屏障模型比较，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.addr.2026.115881,NA,Sissoko C,2026,Advanced drug delivery reviews,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，血脑屏障芯片,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/smtd.202401400,NA,Refaat A,2025,Small methods,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,放射性同位素法评估血脑屏障通透性，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41551-024-01250-2,NA,Shamul JG,2025,Nature biomedical engineering,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X5,体外血脑屏障模型荟萃分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11095-022-03189-y,NA,Ito R,2022,Pharmaceutical research,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,血脑屏障通透性体内外相关，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11095-022-03246-6,NA,Loryan I,2022,Pharmaceutical research,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,脑血分配系数，药代参数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1101/2022.11.14.516429,NA,Fagerholm U.,2022,bioRxiv,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,人脑血游离浓度比可靠性，药代,标题摘要层筛选 2026-12-10,2026-12-10
+10.1208/s12248-021-00648-z,NA,Juhairiyah F,2021,The AAPS journal,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，脂质体脑递送机理,标题摘要层筛选 2026-12-10,2026-12-10
+10.1208/s12248-021-00609-6,NA,Sato S,2021,The AAPS journal,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,中枢药物处置跨种属模型，药代,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejpb.2019.04.004,NA,Hu Y,2019,European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X11,库中已有 4 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/cpt.1373,NA,Billington S,2019,Clinical pharmacology and therapeutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,血脑屏障转运体丰度，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.xphs.2017.03.009,NA,Hu Y,2017,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,脂质体配方对甲氨蝶呤释放与脑递送的影响，需全文核有无配方与表征配对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.8b00611,NA,Hu Y,2018,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,待定,,聚乙二醇化脂质体对苯海拉明脑递送的影响，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/17425247.2025.2462767,NA,Hammarlund-Udenaes M,2025,Expert opinion on drug delivery,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,排除,X5,综述，中枢递送评估,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.nanolett.6c00689,NA,Grumelot S,2026,Nano letters,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,LNP 蛋白冠形成机制，无载荷配对数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.5c19757,NA,Lu CE,2026,ACS nano,NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 242 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.34133/csbj.0020,NA,Xia Q,2026,Computational and structural biotechnology journal,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,系统综述，纳米粒跨血脑屏障的计算建模,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.cbi.2024.111084,NA,Ghosh A,2024,Chemico-biological interactions,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,待定,,固体脂质纳米粒载山奈酚脑递送，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2024.02.020,NA,Zhang Y,2024,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X2,载脂蛋白招募调控，蛋白冠研究,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2024.06.005,NA,Du Q,2024,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X2,多肽功能化脂质体,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d2bm01846b,NA,Waggoner LE,2023,Biomaterials science,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X1,核酸载荷，库中已有 2 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.nanolett.2c03741,NA,Paunovska K,2022,Nano letters,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷，ApoE 与低密度脂蛋白受体依赖性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.apsb.2021.09.029,NA,Tang Y,2022,Acta pharmaceutica Sinica. B,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,待定,,载药量与多次给药对蛋白冠和脑递送的影响，需全文核载荷身份,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.biomaterials.2021.120888,NA,Xiao W,2021,Biomaterials,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X2,转铁蛋白修饰，蛋白冠,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-021-24323-1,NA,Kucharz K,2021,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,毛细血管后微静脉跨胞吞，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2020.119821,NA,Wünsch A,2020,International journal of pharmaceutics,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X3,仿脂蛋白纳米粒卵磷脂包衣，无明确载荷配对,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics13010038,NA,Topal GR,2020,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,待定,,ApoE 靶向固体脂质纳米粒载多奈哌齐，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-019-11593-z,NA,Zhang Z,2019,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，蛋白冠功能操控,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.8b03500,NA,Cox A,2018,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,蛋白冠跨血脑屏障演变，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.nano.2017.11.008,NA,Dal Magro R,2018,"Nanomedicine : nanotechnology, biology, and medicine",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,人工载脂蛋白冠，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2017.01.039,NA,Dal Magro R,2017,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,待定,,ApoE 修饰固体脂质纳米粒跨血脑屏障，有包封率，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.bioconjchem.6b00705,NA,Neves AR,2017,Bioconjugate chemistry,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,待定,,ApoE 功能化固体脂质纳米粒脑递送，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12951-016-0177-x,NA,Neves AR,2016,Journal of nanobiotechnology,NA,NA,NA,NA,NA,全文已取,cc by,待定,,白藜芦醇固体脂质纳米粒，有包封率，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2014.08.003,NA,Jose S,2014,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,白藜芦醇固体脂质纳米粒体内药代，需全文核配方表,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jm901036q,NA,Fridén M,2009,Journal of medicinal chemistry,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,结构与脑暴露关系，药代数据集,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.celbio.2025.100130,NA,NA,2025,Cell Biomaterials,NA,NA,NA,NA,NA,开放获取受阻,CC BY-NC（Crossref）,排除,X12,机器学习驱动的脑靶向递送系统设计,标题摘要层筛选 2026-12-10,2026-12-10
+10.2147/ijn.s452316,NA,Bonaccorso A,2024,International journal of nanomedicine,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X5,鼻脑递送纳米体系的文献数据相关性分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.3c00880,NA,Yousfan A,2024,Molecular pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 93 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d1na00712b,NA,Sarode A,2022,Nanoscale advances,NA,NA,NA,NA,NA,全文已取,cc by,排除,X1,寡核苷酸载荷，库中已有 19 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.celbio.2025.100303,NA,NA,2025,Cell Biomaterials,NA,NA,NA,NA,NA,开放获取受阻,CC BY-NC-ND（Crossref）,排除,X1,核酸载荷，DNA 条形码,标题摘要层筛选 2026-12-10,2026-12-10
+10.1208/s12249-025-03226-0,NA,Tsichlis I,2025,AAPS PharmSciTech,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,脂质组成对稳定性释放抗氧化活性的对照研究，像 L 类，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s10404-024-02753-9,NA,NA,2024,Microfluidics and Nanofluidics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,微流控共载姜黄素与槲皮素，共载需核是否可归因到单分子，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jacs.5c13982,NA,Zhang Y,2025,Journal of the American Chemical Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.nanolett.2c01133,NA,Da Silva Sanchez AJ,2022,Nano letters,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷，条形码,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jacs.5c22504,NA,Wang Q,2026,Journal of the American Chemical Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2021.05.047,NA,Kim J,2021,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,质粒 DNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1073/pnas.1620874114,NA,Dahlman JE,2017,Proceedings of the National Academy of Sciences of the United States of America,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷，条形码,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2019.10.028,NA,Guimaraes PPG,2019,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷，库中已有 16 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adhm.202501914,NA,Xu L,2025,Advanced healthcare materials,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,核酸载荷，DNA 条形码,标题摘要层筛选 2026-12-10,2026-12-10
+10.1208/s12248-025-01168-w,NA,de la Peña A,2025,The AAPS journal,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,药代 CRO 的数据质量，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1093/mictod/qaaf037,NA,NA,2025,Microscopy Today,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,会议简讯,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adtp.202400124,NA,NA,2024,Advanced Therapeutics,NA,NA,NA,NA,NA,开放获取受阻,CC BY（Crossref）,排除,X13,纳米药物材料趋势与成本,标题摘要层筛选 2026-12-10,2026-12-10
+10.1111/jmi.13246,NA,O'Toole PJ,2024,Journal of microscopy,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,公共平台成本回收,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/19420862.2020.1754999,NA,Farid SS,2020,mAbs,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X13,生物制药工艺开发成本,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2019.02.030,NA,Caputo F,2019,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,排除,X5,粒径分布测量的机构联合意见,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2026.126581,NA,Misto S,2026,International journal of pharmaceutics,NA,NA,NA,NA,NA,开放获取受阻,cc by,排除,X3,高通量 LNP 生产与表征流程验证，无载荷配对数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s41120-026-00192-0,NA,NA,2026,AAPS Open,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,溶解度与无定型固体分散体平台，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-026-71204-6,NA,Abbas F,2026,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,数字制剂师与压片数据工厂，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1371/journal.pbio.1002165,NA,Freedman LP,2015,PLoS biology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,临床前研究可重复性的经济学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41596-018-0066-x,NA,Bergmann S,2018,Nature protocols,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X13,血脑屏障类器官，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s00216-026-06854-y,NA,Tavernaro I,2026,Analytical and bioanalytical chemistry,NA,NA,NA,NA,NA,全文已取,CC BY（Crossref）,排除,X13,表面功能化候选参考物质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1088/1361-6501/ab7a6a,NA,NA,2020,Measurement Science and Technology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,DLS 粒径测量不确定度,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-020-78872-4,NA,Ragheb R,2020,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,多重散射对粒径与多分散指数的影响,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.talanta.2019.06.062,NA,Varenne F,2019,Talanta,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,电泳光散射 Zeta 测量方式比较,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.colsurfa.2018.09.006,NA,NA,2019,Colloids and Surfaces A: Physicochemical and Engineering Aspects,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,光散射表征规程应用,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2017.11.035,NA,Yamamoto E,2018,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,直接进样法快速测阿霉素脂质体包封率，需全文核有无配方表,标题摘要层筛选 2026-12-10,2026-12-10
+10.1134/s1995078018010068,NA,NA,2018,Nanotechnologies in Russia,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,Zeta 标准参考物质研制,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.impact.2018.04.002,NA,NA,2018,NanoImpact,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,DLS 粒径可重复性,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fcvm.2017.00068,NA,Parsons MEM,2017,Frontiers in cardiovascular medicine,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,纳米颗粒跟踪分析浓度测量规程,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-017-14981-x,NA,Vogel R,2017,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,可调电阻脉冲单颗粒 Zeta,标题摘要层筛选 2026-12-10,2026-12-10
+10.14573/altex.1605021,NA,Elliott JT,2017,ALTEX,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,纳米细胞毒性测定实验室间协调,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2016.10.016,NA,Varenne F,2016,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,单分散纳米材料 DLS 规程,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.apt.2010.11.001,NA,NA,2011,Advanced Powder Technology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,DLS 与离心沉降法验证,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.partic.2010.01.003,NA,NA,2010,Particuology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,浓度对 Zeta 测量的影响,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d4cp03621b,NA,Goold SR,2025,Physical chemistry chemical physics : PCCP,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,SAMPL9 分配系数预测挑战,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2023.123012,NA,Maharjan R,2023,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 疫苗工艺的机器学习,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fmolb.2022.1042720,NA,Metwally AA,2022,Frontiers in molecular biosciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,siRNA 可离子化脂质体外预测,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/17460441.2020.1718101,NA,Tsantili-Kakoulidou A.,2020,Expert opinion on drug discovery,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,固定化人工膜色谱，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2024.08.015,NA,Mi K,2024,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,排除,X12,机器学习预测组织分布与肿瘤递送,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41587-024-02490-y,NA,Witten J,2025,Nature biotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷，肺部基因治疗,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41563-024-01867-3,NA,Li B,2024,Nature materials,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷，可离子化脂质发现,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s13346-026-02125-6,NA,Forrester J,2026,Drug delivery and translational research,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,脂质配比的单因素与实验设计对照，像 L 类，需全文核载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/advs.202511551,NA,Lam L,2025,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，LNP 开发的高通量策略,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2023.07.040,NA,Chou WC,2023,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X12,人工智能辅助的生理药代模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.2147/ijn.s344208,NA,Lin Z,2022,International journal of nanomedicine,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X12,机器学习预测肿瘤递送,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.apsb.2021.11.021,NA,Wang W,2022,Acta pharmaceutica Sinica. B,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,mRNA 疫苗配方预测,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.rineng.2026.110478,NA,NA,2026,Results in Engineering,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X3,微流控器件制造公差对纳米粒性质的影响，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.onano.2026.100302,NA,NA,2026,OpenNano,NA,NA,NA,NA,NA,开放获取受阻,CC BY（Crossref）,排除,X5,包封率测定方法指南,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.langmuir.3c03872,NA,Sato T,2024,Langmuir : the ACS journal of surfaces and colloids,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,拉曼探头实时评估脂质体制备中的药物，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.3c00390,NA,O'Brien Laramy MN,2023,Molecular pharmaceutics,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X11,库中已有 72 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jpba.2020.113642,NA,Fan Y,2021,Journal of pharmaceutical and biomedical analysis,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，脂质体与脂质纳米粒的分析表征,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/nano9010018,NA,Teulon JM,2018,"Nanomaterials (Basel, Switzerland)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,纳米粒粒径测量的操作要点,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11051-011-0423-y,NA,NA,2011,Journal of Nanoparticle Research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,粒径与表面电荷实验室间比对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejps.2026.107556,NA,Minelli C,2026,European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X5,脂质体与 LNP 表征教程,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jev2.12052,NA,Vogel R,2021,Journal of extracellular vesicles,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,参考物质与细胞外囊泡颗粒浓度测量,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/foods14152626,NA,Jovanović AA,2025,"Foods (Basel, Switzerland)",NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 1 行，且载荷是野生百里香提取物不是单一分子,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ijms241713542,NA,Pisani S,2023,International journal of molecular sciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X2,蛋白载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adma.201901556,NA,Modena MM,2019,"Advanced materials (Deerfield Beach, Fla.)",NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,排除,X5,综述，纳米粒表征测什么,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fchem.2026.1794154,NA,Sumayli A,2026,Frontiers in chemistry,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,配方参数对包封率的影响分析，需全文核配方与分子身份,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jpcb.5c01399,NA,Schroder R,2025,The journal of physical chemistry. B,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,分子动力学与固体核磁,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s44386-025-00014-5,NA,Wang R,2025,npj drug discovery,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,已上市脂质体药物的分子动力学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adma.202419538,NA,Ojansivu M,2025,"Advanced materials (Deerfield Beach, Fla.)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,剪接转换寡核苷酸载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jacs.5c10908,NA,Zhao Y,2025,Journal of the American Chemical Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,可离子化脂质构象与内体膜破坏，无载荷配对数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.chroma.2024.465286,NA,Orzel D,2024,Journal of chromatography. A,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,固定化人工膜色谱与脂质体电动毛细管色谱比较,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/anie.202301077,NA,Wang Z,2023,Angewandte Chemie (International ed. in English),NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,氟化对亲脂性与膜分配的调节,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jcis.2024.02.076,NA,Spinozzi F,2024,Journal of colloid and interface science,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X3,小角 X 射线解析 LNP 内部结构,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jpcb.3c01296,NA,Dehghani-Ghahnaviyeh S,2023,The journal of physical chemistry. B,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,可离子化氨基脂质在膜中的分布,标题摘要层筛选 2026-12-10,2026-12-10
+10.1073/pnas.2310491120,NA,Philipp J,2023,Proceedings of the National Academy of Sciences of the United States of America,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X3,阳离子可离子化脂质中间相的 pH 依赖结构转变,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jcc.27086,NA,Sun Y,2023,Journal of computational chemistry,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,正辛醇水分配系数的自由能计算,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/agt2.369,NA,NA,2023,Aggregate,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,待定,,浓度控制顺序纳米沉淀制备高载药 LNP，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsanm.2c02214,NA,NA,2022,ACS Applied Nano Materials,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,纳米结构脂质载体核壳结构与脂质组成，需核有无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1208/s12248-021-00651-4,NA,Levy ES,2021,The AAPS journal,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,微流控脂质体与脂质盘临床前制剂开发的系统方法，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2020.120051,NA,Maritim S,2021,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,脂质体配方参数对包封稳定性释放的综合分析，像 L 类，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/smll.201903156,NA,Pink DL,2019,"Small (Weinheim an der Bergstrasse, Germany)",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,固体脂质纳米粒结构,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2019.01.036,NA,Khalkhali M,2019,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,脂质纳米粒囊泡结构的分子动力学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejps.2018.01.029,NA,Loureiro DRP,2018,European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,脂质体与胶束生物仿生模型评估亲脂性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jpcb.7b10795,NA,Viger-Gravel J,2018,The journal of physical chemistry. B,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X1,siRNA 与 mRNA 载荷，动态核极化核磁,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejpb.2016.07.019,NA,Hathout RM,2016,European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X12,固体脂质纳米粒载药的分子动力学与对接,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/mp400765n,NA,Fugit KD,2014,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,脂质体中药物渗透与结合系数的动态非漏槽法,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2011.12.019,NA,Xu X,2012,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,预测亲水药物在单层脂质体中的包封，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jps.21125,NA,Joguparthi V,2008,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,凝胶相脂质双层的药物渗透与分配,标题摘要层筛选 2026-12-10,2026-12-10
+10.1562/0031-8655(2002)076<0127:dlbcop>2.0.co;2,NA,Kepczyński M,2002,Photochemistry and photobiology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,卟啉与脂质体结合常数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1023/a:1011954332221,NA,Avdeef A,1998,Pharmaceutical research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,可离子化药物的脂质体膜水分配系数测定，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.colsurfb.2019.110711,NA,García-Manrique P,2020,"Colloids and surfaces. B, Biointerfaces",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,药物分子量对囊泡粒径与包封率的影响，像 P 类，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-026-48068-3,NA,Krawczyńska K,2026,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,槲皮素脂质体新配方开发，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1111/jfpe.70499,NA,NA,2026,Journal of Food Process Engineering,NA,NA,NA,NA,NA,开放获取受阻,CC BY（Crossref）,待定,,脂质纳米粒缓释黄酮，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-023-43689-4,NA,Hoseini B,2023,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,机器学习分析影响脂质体粒径与多分散指数的因素,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics15071944,NA,Ranjbar S,2023,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，黄酮与黄酮木脂素的脂质递送体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jddst.2019.101477,NA,NA,2020,Journal of Drug Delivery Science and Technology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,隐形脂质体载槲皮素的开发与优化，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2019.118918,NA,Kovačević AB,2020,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,脂质筛选与他克莫司纳米结构脂质载体，像 L 类，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41563-017-0007-z,NA,Shamay Y,2018,Nature materials,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,待定,,自组装定量预测与靶向纳米药物，需全文核实验数据形态,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jddst.2022.103094,NA,NA,2022,Journal of Drug Delivery Science and Technology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,脂质体与壳聚糖体局部递送槲皮素比较，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.apsb.2025.12.011,NA,Shen C,2026,Acta pharmaceutica Sinica. B,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，机器学习赋能的制剂设计,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.chemphyslip.2023.105294,NA,Ermilova I,2023,Chemistry and physics of lipids,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,可离子化脂质穿膜的自由能计算,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/s0301-4622(01)00227-7,NA,Rodrigues C,2001,Biophysical chemistry,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,导数分光光度法测分配系数，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.foodchem.2023.136680,NA,Melchior S,2023,Food chemistry,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,高压均质法制备槲皮素纳米脂质体，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1208/s12249-023-02547-2,NA,Shahiwala AF,2023,AAPS PharmSciTech,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X11,库中已有 114 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/foods14060973,NA,Lüdtke FL,2025,"Foods (Basel, Switzerland)",NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，脂质纳米粒配方生产与表征规程,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fmolb.2024.1321364,NA,Kim LJ,2024,Frontiers in molecular biosciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,LNP 结构数据仓库，无载荷配对数值,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adhm.202500383,NA,Hanafy BI,2025,Advanced healthcare materials,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X1,核酸载荷，细胞嗜性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.5c08608,NA,Canchola A,2025,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X5,蛋白冠组成的荟萃分析与机器学习,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.4c07615,NA,Cheng L,2024,ACS nano,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X1,质粒 DNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.dib.2026.112926,NA,Abrori S,2026,Data in brief,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X12,合成数据集，非实测,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics18060764,NA,Gonçalves RS.,2026,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，纳米药物开发中的人工智能,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics18040489,NA,Hong Hoang J,2026,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，核酸递送 LNP 的工业化生产,标题摘要层筛选 2026-12-10,2026-12-10
+10.48550/arxiv.2607.14849,NA,NA,2026,arXiv,NA,NA,NA,NA,NA,未列入取全文清单,DOI 未在 Crossref 解析到，需人工核实,排除,X13,材料合成可重复性，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.5334/dsj-2026-014,NA,NA,2026,Data Science Journal,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,离子交换色谱的 FAIR 数据流程,标题摘要层筛选 2026-12-10,2026-12-10
+10.2533/chimia.2025.36,NA,Hemani Y,2025,Chimia,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,openBIS 数据平台,标题摘要层筛选 2026-12-10,2026-12-10
+10.5334/jors.391,NA,NA,2025,Journal of Open Research Software,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,电子实验记录本方案,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s13321-025-01021-4,NA,Lin CL,2025,Journal of cheminformatics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,电子实验记录本语义标准化,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41597-024-03349-2,NA,Seep L,2024,Scientific data,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,生物医学元数据表,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12989-022-00499-2,NA,Siivola KM,2022,Particle and fibre toxicology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,纳米材料遗传毒性研究质量评价,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s40820-022-00922-5,NA,Sharifi S,2022,Nano-micro letters,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,纳米药物分析表征方法标准化,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/smll.202005622,NA,Drobne D.,2021,"Small (Weinheim an der Bergstrasse, Germany)",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,纳米毒性报告元数据清单,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.8b07562,NA,Labouta HI,2019,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,纳米粒细胞毒性文献挖掘荟萃分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/nnano.2015.338,NA,Oh E,2016,Nature nanotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,含镉量子点细胞毒性荟萃分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/c5nr08944a,NA,Marchese Robinson RL,2016,Nanoscale,NA,NA,NA,NA,NA,全文已取,Crossref 未列许可,排除,X13,纳米材料数据完整性评价,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ijms27031472,NA,Kim KH,2026,International journal of molecular sciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，脂质组学分析壁垒,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.langmuir.6c01982,NA,Sousa LR,2026,Langmuir : the ACS journal of surfaces and colloids,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,红细胞膜掺入的仿生脂质体，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41563-024-02114-5,NA,Wang C,2025,Nature materials,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2024.124686,NA,Vargas R,2024,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X5,系统综述，LNP 表面修饰策略,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d2cs00998f,NA,Fu L,2023,Chemical Society reviews,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X5,综述，被动靶向纳米粒,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jasms.3c00110,NA,Panda A,2023,Journal of the American Society for Mass Spectrometry,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X2,膜蛋白与脂质特异性，蛋白脂质体,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.actbio.2022.12.058,NA,Mateos-Maroto A,2023,Acta biomaterialia,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,脂质组成调控脂质体细胞摄取，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.bbamem.2020.183446,NA,Zhiliakov A,2021,Biochimica et biophysica acta. Biomembranes,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,脂质畴粗化动力学的相场模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.4c15013,NA,Sela M,2025,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.critrevonc.2026.105448,NA,Zhu X,2026,Critical reviews in oncology/hematology,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，RNA 治疗的 LNP 靶向策略,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.mtbio.2026.103568,NA,Liu Y,2026,Materials today. Bio,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，克服肝嗜性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2025.114573,NA,Zeng J,2026,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，高通量与人工智能辅助的 LNP 设计,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/wnan.70027,NA,Chou WC,2025,Wiley interdisciplinary reviews. Nanomedicine and nanobiotechnology,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X5,综述，纳米医学中的机器学习,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.addr.2023.115108,NA,Bao Z,2023,Advanced drug delivery reviews,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，机器学习对制剂开发的影响,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.talanta.2026.129727,NA,Gregar F,2026,Talanta,NA,NA,NA,NA,NA,开放获取受阻,cc by,排除,X13,食品元素认证参考物质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2024.123890,NA,Hokkala E,2024,International journal of pharmaceutics,NA,NA,NA,NA,NA,开放获取受阻,cc by,排除,X13,热力学溶解度测量,标题摘要层筛选 2026-12-10,2026-12-10
+10.1073/pnas.2426601122,NA,Sjöberg M,2025,Proceedings of the National Academy of Sciences of the United States of America,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,单颗粒 LNP 多参数功能表征，无载荷配对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jcis.2023.12.165,NA,Gilbert J,2024,Journal of colloid and interface science,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,核酸递送 LNP 结构演变,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.cis.2024.103156,NA,Caselli L,2024,Advances in colloid and interface science,NA,NA,NA,NA,NA,开放获取受阻,cc by-nc-nd,排除,X5,综述，小角 X 射线与中子散射,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.biomaterials.2025.123739,NA,Nasiri R,2026,Biomaterials,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，仿生组织屏障芯片,标题摘要层筛选 2026-12-10,2026-12-10
+10.1371/journal.pone.0236770,NA,Thomsen MS,2021,PloS one,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,跨种属体外血脑屏障,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fddev.2026.1839747,NA,Hemmingsen LM,2026,Frontiers in drug delivery,NA,NA,NA,NA,NA,全文已取,cc by,待定,,脂质体递送多酚用于慢性创面，需全文核分子身份与配方,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.5c00863,NA,Ponduri TK,2025,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,壳聚糖纳米粒，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s42238-025-00308-5,NA,Upadhyay G,2025,Journal of cannabis research,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,大麻二酚鼻腔纳米制剂的脑区分布，需全文核是否脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.apsb.2014.10.005,NA,Yasir M,2014,Acta pharmaceutica Sinica. B,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,待定,,氟哌啶醇固体脂质纳米粒鼻脑递送，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/jfb17080377,NA,Hu H,2026,Journal of functional biomaterials,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，机器学习增强的生理药代模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/10717544.2025.2585612,NA,Hu J,2025,Drug delivery,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,血脑屏障通透性替代模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1111/cts.70226,NA,Sundheimer JK,2025,Clinical and translational science,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X5,脑微透析操作建议,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acschemneuro.2c00673,NA,Pawar SD,2023,ACS chemical neuroscience,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,待定,,阿莫沙平固体脂质纳米粒，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics15020443,NA,Ilić T,2023,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，中枢疾病的肠外脂质纳米粒,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d2lc00507g,NA,Xiao RR,2022,Lab on a chip,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,灌流阵列芯片筛选脑内皮通透性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11095-022-03266-2,NA,Kucharz K,2022,Pharmaceutical research,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,双光子显微镜观察血脑屏障转运,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/cpt.2227,NA,Storelli F,2021,Clinical pharmacology and therapeutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X13,P 糖蛋白底物脑血比预测,标题摘要层筛选 2026-12-10,2026-12-10
+10.1089/biores.2019.0026,NA,Ohshima M,2019,BioResearch open access,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,诱导多能干细胞血脑屏障模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/bit.26045,NA,Wang YI,2017,Biotechnology and bioengineering,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X13,微流控血脑屏障模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s10439-014-1086-5,NA,Booth R,2014,Annals of biomedical engineering,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,微流控血脑屏障通透性分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/2045-8118-10-6,NA,Loryan I,2013,Fluids and barriers of the CNS,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,脑片法研究药物分布,标题摘要层筛选 2026-12-10,2026-12-10
+10.1371/journal.pone.0080634,NA,Culot M,2013,PloS one,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,体外血脑屏障模型评估游离分数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/jcbfm.2009.200,NA,Fridén M,2010,Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,排除,X13,残留血校正的脑暴露测量,标题摘要层筛选 2026-12-10,2026-12-10
+10.1124/dmd.106.012294,NA,Kalvass JC,2007,Drug metabolism and disposition: the biological fate of chemicals,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,34 个药物的脑血游离分数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1124/dmd.105.007914,NA,Becker S,2006,Drug metabolism and disposition: the biological fate of chemicals,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,脑片法效用评估,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d4lc00633j,NA,Ceccarelli MC,2024,Lab on a chip,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,三维血脑屏障模型的传感微流控监测,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12987-024-00583-z,NA,Bällgren F,2024,Fluids and barriers of the CNS,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,羟考酮在猪体内的中枢递送,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics15051507,NA,Melander E,2023,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X2,环肽载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics18060670,NA,Tiwari S,2026,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X12,机器学习预测血脑屏障通透性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-026-74240-4,NA,Borhan B,2026,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X3,蛋白聚集体与脂蛋白融合对 LNP 蛋白冠的影响,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jcim.4c02212,NA,Spielvogel CP,2025,Journal of chemical information and modeling,NA,NA,NA,NA,NA,全文已取,cc by,排除,X12,机器学习整合预测血脑屏障穿透,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ijms262211228,NA,Zhu B,2025,International journal of molecular sciences,NA,NA,NA,NA,NA,全文已取,cc by,排除,X12,特征引导的机器学习研究被动通透性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-025-63726-2,NA,Voke E,2025,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejps.2025.107272,NA,Laabs M,2025,European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences,NA,NA,NA,NA,NA,开放获取受阻,cc by,待定,,仿脂蛋白纳米粒载氟比洛芬酯，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d4na00345d,NA,Imperlini E,2024,Nanoscale advances,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X3,不同脂质体配方的血浆蛋白冠，无载荷配对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2024.07.044,NA,van Straten D,2024,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,生物体液特异蛋白冠对 LNP 的影响,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jcim.3c00150,NA,Lawrenz M,2023,Journal of chemical information and modeling,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,排除,X12,计算物理法预测脑血分配系数,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics15082082,NA,Mihailova L,2023,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 4 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2022.03.017,NA,Kurano T,2022,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,待定,,不同表面性质脂质体的鼻脑递送动力学，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.2c02084,NA,Chen C,2022,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,靶向脂质体表面配体密度定量，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12951-021-01097-8,NA,Zhang ZA,2021,Journal of nanobiotechnology,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,胶束体系，非脂质体,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adtp.202000092,NA,Hartl N,2021,Advanced therapeutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,聚合物纳米粒，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/10717544.2017.1410263,NA,Ishak RAH,2017,Drug delivery,NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 1 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/c7sc00732a,NA,Rajora MA,2017,Chemical science,NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 2 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jcim.6b00229,NA,Dolgikh E,2016,Journal of chemical information and modeling,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X12,脑血分配系数的定量构效模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jps.24301,NA,Varadharajan S,2015,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X12,脑血浓度比的计算预测,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11095-013-1171-8,NA,Andar AU,2014,Pharmaceutical research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,微流控制备脂质体研究粒径对摄取的影响，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1371/journal.pone.0032568,NA,Wagner S,2012,PloS one,NA,NA,NA,NA,NA,全文已取,cc by,排除,X13,ApoE 修饰纳米粒在脑毛细血管内皮的摄取机制,标题摘要层筛选 2026-12-10,2026-12-10
+10.1124/jpet.111.184200,NA,Uchida Y,2011,The Journal of pharmacology and experimental therapeutics,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,血脑屏障蛋白质组学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2009.03.002,NA,Zensi A,2009,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,白蛋白纳米粒，非脂质体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s00018-007-6390-x,NA,Kim HR,2007,Cellular and molecular life sciences : CMLS,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,低密度脂蛋白受体介导的内吞,标题摘要层筛选 2026-12-10,2026-12-10
+10.1124/jpet.105.097139,NA,Michaelis K,2006,The Journal of pharmacology and experimental therapeutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,白蛋白纳米粒共价连接载脂蛋白,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.brainres.2004.12.007,NA,MacKay JA,2005,Brain research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X3,对流增强递送后脂质体在脑内的分布，电荷与粒径调制,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2026.114667,NA,Zhai Z,2026,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X12,机器学习引导的鼻脑递送优化,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s10822-026-00900-8,NA,Dave HK,2026,Journal of computer-aided molecular design,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X12,机器学习比较经皮递送算法,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/17425247.2023.2274902,NA,Correia AC,2023,Expert opinion on drug delivery,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X5,综述，实验设计优化鼻脑脂质纳米粒,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/10717544.2017.1309476,NA,Nageeb El-Helaly S,2017,Drug delivery,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X11,库中已有 2 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.heliyon.2024.e37430,NA,Bhargav E,2024,Heliyon,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,待定,,中心复合设计的槲皮素纳米脂质体，含实验设计，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics14101984,NA,Weerapol Y,2022,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,相转变温度法制备载槲皮素挥发油固体脂质纳米粒，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s12034-022-02734-0,NA,NA,2022,Bulletin of Materials Science,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,待定,,电荷与刚性对多层囊泡包封槲皮素的影响，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.foodhyd.2018.03.006,NA,Azzi J,2018,Food Hydrocolloids.,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,待定,,环糊精与脂质体包封槲皮素的比较，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.mtbio.2026.102774,NA,Navid Talemi M,2026,Materials today. Bio,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,排除,X5,综述，可编程 LNP,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-024-50093-7,NA,Su K,2024,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷，库中已有 16 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/adma.202514370,NA,Hamilton AG,2026,"Advanced materials (Deerfield Beach, Fla.)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷，条形码高通量筛选,标题摘要层筛选 2026-12-10,2026-12-10
+10.2147/ijn.s641643,NA,Rodrigues Alves MT,2026,International journal of nanomedicine,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X1,mRNA 载荷，条形码,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.colsurfb.2025.114598,NA,Liu D,2025,"Colloids and surfaces. B, Biointerfaces",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,核酸载荷，条形码加定量聚合酶链反应,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-024-45422-9,NA,Xue L,2024,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X1,mRNA 载荷，库中已有 97 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsnano.4c01171,NA,Hamilton AG,2024,ACS nano,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2024.08.030,NA,Wei PS,2024,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X5,综述，RNA-LNP 递送与条形码策略,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2023.04.005,NA,Huayamares SG,2023,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11095-024-03801-3,NA,Xin L,2025,Pharmaceutical research,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X2,高浓度蛋白制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1001/jamanetworkopen.2024.15445,NA,Sertkaya A,2024,JAMA network open,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,药物研发成本，非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s40273-021-01065-y,NA,Schlander M,2021,PharmacoEconomics,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X5,综述，新药研发成本,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fmed.2021.760762,NA,Simoens S,2021,Frontiers in medicine,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,新药研发成本分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1001/jama.2020.1166,NA,Wouters OJ,2020,JAMA,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,新药上市研发投入估算,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jmedchem.0c00176,NA,DeCorte BL.,2020,Journal of medicinal chemistry,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,制药研发外包格局,标题摘要层筛选 2026-12-10,2026-12-10
+10.4155/bio-2020-0164,NA,Dolman A,2020,Bioanalysis,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X13,生物标志物分析的合同研究组织对标,标题摘要层筛选 2026-12-10,2026-12-10
+10.1109/ugim.2012.6247051,NA,NA,2012,"2012 19th Biennial University/Government/Industry, Micro/Nano Symposium (UGIM)",NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X13,学术公共实验室财务分析,标题摘要层筛选 2026-12-10,2026-12-10
+10.1177/009286159502900414,NA,NA,1995,Therapeutic Innovation & Regulatory Science,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,合同研究组织报价,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.addr.2026.115862,NA,Kelly OM,2026,Advanced drug delivery reviews,NA,NA,NA,NA,NA,全文已取,cc by-nc-nd,排除,X5,综述，纳米药物放大与模型体系,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-024-01754-7,NA,Joyce P,2024,Nature nanotechnology,NA,NA,NA,NA,NA,开放获取受阻,仅出版商或 TDM 条款，需订阅,排除,X5,综述，纳米药物临床转化框架,标题摘要层筛选 2026-12-10,2026-12-10
+10.1109/mnano.2020.3009962,NA,NA,2020,IEEE Nanotechnology Magazine,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X13,纳米材料环境健康安全表征,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41524-022-00947-9,NA,NA,2022,npj Computational Materials,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X12,多保真度机器学习材料筛选,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.4c01256,NA,Papakostas G,2025,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,喷墨打印法筛选无定型固体分散体，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.matt.2023.02.007,NA,Hickman RJ,2023,Matter,NA,NA,NA,NA,NA,全文已取,仅出版商或 TDM 条款，需订阅,排除,X5,综述，自驱动实验室,标题摘要层筛选 2026-12-10,2026-12-10
+10.1001/jamanetworkopen.2022.31609,NA,Sertkaya A,2022,JAMA network open,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,复杂医疗器械开发成本,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.xphs.2020.10.040,NA,Ren CD,2021,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X2,治疗性蛋白制剂的高通量工作流,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.addma.2019.100792,NA,NA,2019,Additive Manufacturing,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X13,喷墨打印流体性质表征,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/cpz1.1067,NA,Malik JR,2024,Current protocols,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X13,四细胞体外血脑屏障模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jpcb.5c06494,NA,Grabenwarter L,2026,The journal of physical chemistry. B,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,多峰高分散体系的累积量法,标题摘要层筛选 2026-12-10,2026-12-10
+10.7554/elife.100840,NA,International Brain Laboratory,2025,eLife,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,小鼠电生理测量可重复性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-022-23013-2,NA,Syama K,2022,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,LNP 与脂质体参考物质细胞毒性，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s12647-022-00552-7,NA,NA,2022,MAPAN,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,单分散聚苯乙烯参考物质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s11018-021-01936-y,NA,NA,2021,Measurement Techniques,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,液相颗粒 Zeta 参考物质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.analchem.5b03584,NA,Roger V,2016,Analytical chemistry,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,动态光散射多分散性估计量,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/ppsc.201100038,NA,NA,2010,Particle & Particle Systems Characterization,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,二氧化硅粒径与 Zeta 认证参考物质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acssynbio.2c00684,NA,Supramaniam P,2023,ACS synthetic biology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,仿细胞巨单层囊泡，模型膜体系非制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-025-03947-z,NA,Fumagalli F,2025,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X3,二次离子质谱测聚乙二醇化脂质体表面密度，无载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1115/1.4037124,NA,NA,2017,Journal of Micro and Nano-Manufacturing,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,纳米颗粒跟踪分析基准,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.analchem.5b01741,NA,Montoro Bustos AR,2015,Analytical chemistry,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,单颗粒电感耦合等离子体质谱金纳米粒比对,标题摘要层筛选 2026-12-10,2026-12-10
+10.1088/0026-1394/50/6/663,NA,Rice SB,2013,Metrologia,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,透射电镜粒径分布实验室间比对,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/membranes15090259,NA,Khodadadi E,2025,Membranes,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，脂质体分子动力学模拟,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2025.126449,NA,Massotti V,2026,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,RNA-LNP 自组装的粗粒化模拟,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ijpharm.2023.123414,NA,Hoseini B,2023,International journal of pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,姜黄素脂质体包封率影响因素优化，需全文核配方与分子身份,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.talanta.2023.125434,NA,Jerga R,2024,Talanta,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,脂质体水分配系数测定装置,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/jacs.2c10670,NA,Tilstra G,2023,Journal of the American Chemical Society,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,mRNA 载荷，肌内递送,标题摘要层筛选 2026-12-10,2026-12-10
+10.1039/d3na00484h,NA,Hogarth C,2024,Nanoscale advances,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,非聚乙二醇化脂质表面活性剂在 LNP 中的作用，需全文核载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/elps.202000382,NA,Jiang H,2021,Electrophoresis,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,脂质体电动色谱测脂水分配系数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ejpb.2018.10.017,NA,Gordillo-Galeano A,2018,European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,综述，固体脂质纳米粒与纳米结构脂质载体,标题摘要层筛选 2026-12-10,2026-12-10
+10.1248/cpb.c12-00475,NA,Das S,2013,Chemical & pharmaceutical bulletin,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,聚乳酸羟基乙酸共聚物纳米粒，非脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jps.21244,NA,Giaginis C,2008,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，亲脂性替代测度,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/js9804213,NA,Balon K,1999,Journal of pharmaceutical sciences,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,滴定法测可离子化药物的脂质体分配,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-026-37098-6,NA,Rahdar A,2026,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,机器学习与物理建模预测吉西他滨纳米复合物,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-025-34943-y,NA,Najafian S,2026,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X12,没食子酸司盘 60 囊泡的粗粒化分子动力学,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/smll.202405618,NA,Bae SH,2025,"Small (Weinheim an der Bergstrasse, Germany)",NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,mRNA 疫苗，机器学习理性设计,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ma16165509,NA,Tsichlis I,2023,"Materials (Basel, Switzerland)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,非离子表面活性剂的脂质体与液晶脂质纳米粒载槲皮素，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/nano15131034,NA,Cassayre M,2025,"Nanomaterials (Basel, Switzerland)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,实验设计优化固体脂质纳米粒配方第一部分，需全文核载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsomega.5c04754,NA,Shang X,2025,ACS omega,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,油酸壳固体脂质纳米复合物载槲皮素，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsomega.3c09892,NA,Liu X,2024,ACS omega,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,待定,,响应面法优化槲皮素纳米脂质体制备条件，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics15061656,NA,Tomou EM,2023,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，槲皮素纳米制剂,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics15061593,NA,Viegas C,2023,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，固体脂质纳米粒与纳米结构脂质载体比较（库中已有 18 行来自别处）,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics14081601,NA,Munot N,2022,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,槲皮素纳米螺旋体与脂质体比较，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/molecules26092694,NA,Talarico L,2021,"Molecules (Basel, Switzerland)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,凝聚法制备固体脂质纳米粒缓释槲皮素，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/jsfa.9396,NA,Rodriguez EB,2019,Journal of the science of food and agriculture,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,米糠磷脂纳米脂质体包封槲皮素，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.lwt.2017.06.048,NA,Hao J,2017,Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,壳聚糖包衣纳米脂质体包封槲皮素，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s40580-026-00531-7,NA,Ha S,2026,Nano convergence,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,机器学习设计仿外泌体脂质纳米粒,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/10717544.2025.2465909,NA,Rafiei M,2025,Drug delivery,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ntm.2026.100117,NA,NA,2026,Nano TransMed,NA,NA,NA,NA,NA,未列入取全文清单,CC BY-NC-ND（Crossref）,排除,X5,系统综述，纳米粒分析的人工智能预测模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41597-026-07982-x,NA,Ahmadi M,2026,Scientific data,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,等离子体医学生物成像数据管理,标题摘要层筛选 2026-12-10,2026-12-10
+10.5334/dsj-2025-013,NA,NA,2025,Data Science Journal,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,数据管理的轻量文件系统方案,标题摘要层筛选 2026-12-10,2026-12-10
+10.1101/2023.02.20.529231,NA,Musyaffa FA,2023,bioRxiv,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X13,电子实验记录元数据抽取,标题摘要层筛选 2026-12-10,2026-12-10
+10.1515/ijb-2022-0070,NA,Stogiannis D,2024,The international journal of biostatistics,NA,NA,NA,NA,NA,未列入取全文清单,Crossref 未列许可,排除,X5,荟萃分析异质性综述,标题摘要层筛选 2026-12-10,2026-12-10
+10.1177/10944281231169942,NA,NA,2023,Organizational Research Methods,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,荟萃分析效应量异质性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1093/gigascience/giad014,NA,Nijsse B,2022,GigaScience,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,组学元数据管理与校验,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-019-0612-x,NA,Faria M,2020,Nature nanotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,MIRIBEL 标准澄清,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.nantod.2019.06.004,NA,Chetwynd AJ,2019,Nano today,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X5,纳米材料生物冠实验最小报告要求,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41565-019-0496-9,NA,Leong HS,2019,Nature nanotechnology,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X5,纳米药物的透明度与可重复性,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41467-025-57488-0,NA,Bian X,2025,Nature communications,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,核酸载荷，小檗碱启发的可离子化脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.actbio.2025.10.018,NA,Tong H,2025,Acta biomaterialia,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X1,siRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.ymthe.2024.03.004,NA,Nong J,2024,Molecular therapy : the journal of the American Society of Gene Therapy,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X1,核酸载荷，缺血性卒中,标题摘要层筛选 2026-12-10,2026-12-10
+10.3389/fmolb.2023.1198044,NA,Ghadami S,2023,Frontiers in molecular biosciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，细胞外囊泡脂质组成,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/smll.202200302,NA,Khalin I,2022,"Small (Weinheim an der Bergstrasse, Germany)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,血管阻断辅助的 LNP 跨血脑屏障尺寸选择性转运，无载荷配对,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ijms20092167,NA,Casares D,2019,International journal of molecular sciences,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，膜脂质组成,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.plipres.2017.03.001,NA,Skotland T,2017,Progress in lipid research,NA,NA,NA,NA,NA,未列入取全文清单,cc by-nc-nd,排除,X5,综述，外泌体脂质,标题摘要层筛选 2026-12-10,2026-12-10
+10.26599/nr.2026.94908571,NA,NA,2026,Nano Research,NA,NA,NA,NA,NA,全文已取,Crossref 未列许可,排除,X5,综述，内源靶向 LNP,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s40580-025-00502-4,NA,Li H,2025,Nano convergence,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，LNP 配方的机器学习技术,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics18070845,NA,Alsaqabi AA,2026,Pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X5,综述，人工智能驱动的纳米药物,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.molpharmaceut.1c00648,NA,Urimi D,2022,Molecular pharmaceutics,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X3,脂质纳米胶囊的小角散射结构表征,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acsami.2c18956,NA,Paracini N,2023,ACS applied materials & interfaces,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X13,纳米粒支撑脂质双层阵列,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ijms24032710,NA,Chaulagain B,2023,International journal of molecular sciences,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，体外血脑屏障实验模型,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.dmpk.2015.10.003,NA,Nagaya Y,2016,Drug metabolism and pharmacokinetics,NA,NA,NA,NA,NA,开放获取受阻,cc by-nc-nd,排除,X13,脑脊液浓度作为间质液替代指标,标题摘要层筛选 2026-12-10,2026-12-10
+10.1021/acs.jcim.5c00590,NA,Zou Y,2025,Journal of chemical information and modeling,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X12,公式引导网络预测脑血分配系数,标题摘要层筛选 2026-12-10,2026-12-10
+10.1080/08982104.2025.2485428,NA,Chen L,2025,Journal of liposome research,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,原子转移自由基聚合法制备聚乙二醇化脂质体用于脑递送，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1038/s41598-024-66897-y,NA,Huang ETC,2024,Scientific reports,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,大语言模型与机器学习预测血脑屏障通透性,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/molecules29204818,NA,Wang R,2024,"Molecules (Basel, Switzerland)",NA,NA,NA,NA,NA,全文已取,cc by,排除,X3,蛋白冠对 LNP 摄取与内吞途径的影响，库中已有 1 行但无配方配对,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/biomedicines12092135,NA,Lubitz LJ,2024,Biomedicines,NA,NA,NA,NA,NA,未列入取全文清单,cc by,待定,,琥珀酰亚胺与葡萄糖修饰脂质体跨血脑屏障，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1088/0957-4484/26/49/495103,NA,Neves AR,2015,Nanotechnology,NA,NA,NA,NA,NA,全文已取,cc by,待定,,两种功能化策略的固体脂质纳米粒脑靶向，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.3109/02652048.2012.692491,NA,Kreuter J.,2013,Journal of microencapsulation,NA,NA,NA,NA,NA,无开放获取副本,Crossref 未列许可,排除,X13,聚合物纳米粒跨血脑屏障机制,标题摘要层筛选 2026-12-10,2026-12-10
+10.1088/2632-2153/ae038a,NA,NA,2025,Machine Learning: Science and Technology,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X12,神经治疗纳米粒释放体系的计算设计,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/ph17060720,NA,K M AS,2024,"Pharmaceuticals (Basel, Switzerland)",NA,NA,NA,NA,NA,全文已取,cc by,排除,X11,库中已有 4 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.2147/ijn.s497480,NA,Zheng Y,2024,International journal of nanomedicine,NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X5,综述，鼻脑递送的固体脂质纳米粒与纳米结构脂质载体,标题摘要层筛选 2026-12-10,2026-12-10
+10.1186/s12951-024-02660-9,NA,He S,2024,Journal of nanobiotechnology,NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X12,纳米体系的计算读跨预测,标题摘要层筛选 2026-12-10,2026-12-10
+10.3390/pharmaceutics14030672,NA,Choi H,2022,Pharmaceutics,NA,NA,NA,NA,NA,全文已取,cc by,排除,X5,综述，外泌体脑靶向递送,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.colsurfb.2020.111076,NA,Abdel Hady M,2020,"Colloids and surfaces. B, Biointerfaces",NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X8,左氧氟沙星与多西环素联合载荷，无法归因到单一分子,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jddst.2020.102164,NA,NA,2020,Journal of Drug Delivery Science and Technology,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,待定,,丁螺环酮固体脂质纳米粒鼻脑递送，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.2147/dddt.s102500,NA,Fatouh AM,2017,"Drug design, development and therapy",NA,NA,NA,NA,NA,全文已取,cc by-nc,排除,X11,库中已有 22 行,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.jconrel.2007.12.018,NA,Kaur IP,2008,Journal of controlled release : official journal of the Controlled Release Society,NA,NA,NA,NA,NA,无开放获取副本,仅出版商或 TDM 条款，需订阅,排除,X5,综述，固体脂质纳米粒脑靶向潜力,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.foodchem.2026.148080,NA,Luo B,2026,Food chemistry,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,待定,,花青素与槲皮素共色素化增强脂质体包封，需全文核能否归因到单分子,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.foodres.2025.116874,NA,Qu W,2025,"Food research international (Ottawa, Ont.)",NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X8,槲皮素与玉米肽共载，无法归因到单一分子,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.molliq.2025.126864,NA,NA,2025,Journal of Molecular Liquids,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,待定,,葡甲胺提升槲皮素水溶性与脂质体包封，需全文,标题摘要层筛选 2026-12-10,2026-12-10
+10.1016/j.apsb.2026.01.002,NA,NA,2026,Acta Pharmaceutica Sinica B,NA,NA,NA,NA,NA,未列入取全文清单,CC BY（Crossref）,排除,X1,mRNA 载荷,标题摘要层筛选 2026-12-10,2026-12-10
+10.1002/advs.202407850,NA,Ivanova A,2025,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",NA,NA,NA,NA,NA,未列入取全文清单,cc by,排除,X4,细胞外囊泡与 LNP 杂合体，条形码,标题摘要层筛选 2026-12-10,2026-12-10
+10.1007/s12247-018-9336-y,NA,NA,2018,Journal of Pharmaceutical Innovation,NA,NA,NA,NA,NA,未列入取全文清单,仅出版商或 TDM 条款，需订阅,排除,X13,制药研发外包伙伴选择,标题摘要层筛选 2026-12-10,2026-12-10
