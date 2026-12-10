@@ -1,9 +1,10 @@
 # 本轮实际用到的配置，由 write_config.py 从代码和环境里读出来，不是手写的
 protocol: docs/modelling-set-comparison-protocol.md
 protocol_commit: "03756abb5a0aabf7bd82f8f4d68d9c93421bdfcf"
-code_commit_at_run_time: "360c05a019b2c6484e940b22ad85623fecf658e8"
-run_date: "2026-11-26"
-arms: [A, B]
+code_commit_at_run_time: "7eea4d62f9af9282f9487a27748e16730c7701f7"
+run_date: "2026-12-10"
+arms: [C]
+arms_note: "arm_rows 列的是三个臂各自的行数，arms 列的是本轮实际训练了哪几个臂"
 seeds: [0, 1, 2, 3, 4]
 folds: 5
 inner_folds_for_tuning: 3
