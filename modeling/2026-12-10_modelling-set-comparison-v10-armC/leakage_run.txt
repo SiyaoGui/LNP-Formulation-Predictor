@@ -1,0 +1,22 @@
+                    feature    variant           block  mutual_info_with_source  arm_bal_acc  missing_share
+             method_missing      value         process                 0.693612     0.952172       0.000000
+     frr_aqueous_to_organic is_missing         process                 0.544148     0.872914       0.586110
+        method_microfluidic      value         process                 0.433097     0.807716       0.000000
+                 tfr_ml_min is_missing         process                 0.373849     0.725211       0.745002
+             process_temp_c is_missing         process                 0.302914     0.712969       0.773062
+          lipid_peg_MolLogP      value lipid_structure                 0.385879     0.567400       0.266924
+            lipid_peg_MolMR      value lipid_structure                 0.377942     0.561949       0.266924
+lipid_peg_NumRotatableBonds      value lipid_structure                 0.389330     0.561620       0.266924
+            lipid_peg_MolWt      value lipid_structure                 0.376792     0.557670       0.266924
+   lipid_peg_HeavyAtomCount      value lipid_structure                 0.407217     0.557670       0.266924
+                 pct_sterol      value     composition                 0.660476     0.541804       0.130130
+                    pct_peg      value     composition                 0.597888     0.524033       0.207296
+     frr_aqueous_to_organic      value         process                 0.479126     0.506370       0.586110
+                 pct_helper      value     composition                 0.982694     0.482076       0.029463
+      lipid_helper_BalabanJ      value lipid_structure                 0.515346     0.479447       0.158190
+         lipid_helper_MolMR      value lipid_structure                 0.619071     0.475788       0.158190
+         lipid_helper_MolWt      value lipid_structure                 0.585204     0.475788       0.158190
+         lipid_peg_BalabanJ      value lipid_structure                 0.389491     0.460614       0.266924
+
+removed at >= 0.98: none
+kept but close (>= 0.90): 1 entries

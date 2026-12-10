@@ -1,0 +1,94 @@
+{
+ "A_vs_C": {
+  "predictor": "hgb__full",
+  "view": "V3",
+  "left": "A",
+  "right": "C",
+  "note": "delta = MAE(left) - MAE(C)，正数表示臂 C 更好",
+  "mean_delta": -0.005509883790711106,
+  "seeds_excluding_zero": 0,
+  "per_seed": [
+   {
+    "seed": 0,
+    "delta": -0.007854396659891905,
+    "ci_low": -0.027900117649749888,
+    "ci_high": 0.007783350569377982,
+    "excludes_zero": false
+   },
+   {
+    "seed": 1,
+    "delta": -0.005943117923739166,
+    "ci_low": -0.01940756761879568,
+    "ci_high": 0.002461141960875436,
+    "excludes_zero": false
+   },
+   {
+    "seed": 2,
+    "delta": -0.005249140269771246,
+    "ci_low": -0.015764318364471636,
+    "ci_high": 0.004383475015605879,
+    "excludes_zero": false
+   },
+   {
+    "seed": 3,
+    "delta": -0.0018754161961413163,
+    "ci_low": -0.010967360183828621,
+    "ci_high": 0.005742924632203864,
+    "excludes_zero": false
+   },
+   {
+    "seed": 4,
+    "delta": -0.006627347904011899,
+    "ci_low": -0.01602456140618773,
+    "ci_high": 0.0041676100811898105,
+    "excludes_zero": false
+   }
+  ]
+ },
+ "B_vs_C": {
+  "predictor": "hgb__full",
+  "view": "V3",
+  "left": "B",
+  "right": "C",
+  "note": "delta = MAE(left) - MAE(C)，正数表示臂 C 更好",
+  "mean_delta": -0.007483459224888267,
+  "seeds_excluding_zero": 1,
+  "per_seed": [
+   {
+    "seed": 0,
+    "delta": -0.012160796873870922,
+    "ci_low": -0.024143873042869534,
+    "ci_high": -0.0014567249610041115,
+    "excludes_zero": true
+   },
+   {
+    "seed": 1,
+    "delta": -0.00671830471233939,
+    "ci_low": -0.01295629421990707,
+    "ci_high": 0.0018376911745484113,
+    "excludes_zero": false
+   },
+   {
+    "seed": 2,
+    "delta": -0.005309400431269096,
+    "ci_low": -0.016271685914700258,
+    "ci_high": 0.004646827445352755,
+    "excludes_zero": false
+   },
+   {
+    "seed": 3,
+    "delta": -0.004881319956489882,
+    "ci_low": -0.011873898337784317,
+    "ci_high": 0.002290891140872926,
+    "excludes_zero": false
+   },
+   {
+    "seed": 4,
+    "delta": -0.008347474150472045,
+    "ci_low": -0.01501427343437206,
+    "ci_high": 0.00012903359841742824,
+    "excludes_zero": false
+   }
+  ]
+ }
+}
