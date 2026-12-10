@@ -1,0 +1,117 @@
+{
+  "rdkit": "2026.09.3",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "data_sha256": {
+    "modelling_set.csv": "546fdac78be4fd1b9897da67a95ca10c9fef77f5d5a5d67d2ffd97c440a2b6b1",
+    "formulations.csv": "50b42c0869068df7e2fc1649facc145643116ffe168bd13ee425991e48af0cd5",
+    "lipid_structures.csv": "8d062a8b27b27ebbe742bcc4fa5e3ac30cb3ec21caa880b61a35f6eca7425cc3",
+    "payload_structures.csv": "434d7df4d5a14cac2353495ba1b17c86616d23f39270ffbf3a14db2352c26c5b",
+    "archive feature_matrix.parquet": "a509c028bc11d9590be7fae6b0c3b6ee1e40115b86bdd6358689d32c207a905d",
+    "data/raw/merged_formulations_v2.csv": "fd51270266971909caf878b0556f1402337500190c5b408e8d0fc214b4ff7329"
+  },
+  "check_recompute_old_rows": {
+    "n_rows": 1934,
+    "n_numeric_cols_compared": 360,
+    "n_cells_different": 0,
+    "columns_with_differences": {},
+    "status_columns_identical": true
+  },
+  "check_old_rows_in_v3": {
+    "size": 0,
+    "pdi": 0,
+    "ee": 0,
+    "doi": 0,
+    "tfr": 0,
+    "flow_ratio": 0,
+    "temp": 0,
+    "method": 0,
+    "device": 0,
+    "lipid_name_or_pct_rows_recurated_in_v3_not_used": {
+      "ionizable": 414,
+      "helper": 53,
+      "sterol": 374,
+      "peg": 773
+    }
+  },
+  "lipid_lookup_hits_new_rows": {
+    "same_role_old_rows": 3463,
+    "any_role_old_rows": 8,
+    "lipid_structures_csv": 6,
+    "not_found": 366
+  },
+  "new_rows": {
+    "n": 1387,
+    "n_in_modelling_set": 546,
+    "status_counts_in_modelling_set": {
+      "ionizable": {
+        "resolved": 294,
+        "unresolved": 156,
+        "not_applicable": 96
+      },
+      "helper": {
+        "resolved": 505,
+        "unresolved": 31,
+        "not_applicable": 10
+      },
+      "sterol": {
+        "resolved": 405,
+        "unresolved": 72,
+        "not_applicable": 69
+      },
+      "peg": {
+        "resolved": 456,
+        "not_applicable": 60,
+        "approximated": 30
+      }
+    },
+    "payload_smiles_rows_in_modelling_set": 58,
+    "prep_method_rows_in_modelling_set": 94,
+    "prep_method_values_in_modelling_set": {
+      "Microfluidic mixing": 49,
+      "dual centrifugation": 45
+    },
+    "device_values_in_modelling_set": {
+      "staggered herringbone chip": 6
+    },
+    "process_numeric_rows_in_modelling_set": {
+      "flow_ratio_imbalance": 6,
+      "total_flow_rate_ml_min_std": 6,
+      "process_temp_c_std": 0
+    }
+  },
+  "old_rows_in_modelling_set_for_contrast": {
+    "n": 1710,
+    "status_counts": {
+      "ionizable": {
+        "not_applicable": 793,
+        "resolved": 780,
+        "unresolved": 136,
+        "unparseable": 1
+      },
+      "helper": {
+        "resolved": 1537,
+        "unresolved": 138,
+        "not_applicable": 35
+      },
+      "sterol": {
+        "resolved": 1612,
+        "not_applicable": 98
+      },
+      "peg": {
+        "resolved": 740,
+        "approximated": 728,
+        "not_applicable": 138,
+        "unresolved": 103,
+        "unparseable": 1
+      }
+    },
+    "prep_method_rows": 1669
+  },
+  "table": {
+    "rows": 3321,
+    "columns": 394,
+    "old_rows": 1934,
+    "rows_in_modelling_set": 2256
+  }
+}
